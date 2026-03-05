@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terminal Access</title>
+    <style>
+        body {
+            background-color: black;
+            color: #00ff00;
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        .container {
+            border: 1px solid #00ff00;
+            padding: 20px;
+            box-shadow: 0 0 15px #00ff00;
+            background: rgba(0, 20, 0, 0.9);
+            text-align: center;
+            width: 80%;
+            max-width: 600px;
+        }
+
+        .typing {
+            font-size: 1.2rem;
+            white-space: nowrap;
+            overflow: hidden;
+            border-right: 3px solid #00ff00;
+            animation: typing 3.5s steps(40, end), blink-caret 0.75s step-end infinite;
+        }
+
+        @keyframes typing {
+            from { width: 0 }
+            to { width: 100% }
+        }
+
+        @keyframes blink-caret {
+            from, to { border-color: transparent }
+            50% { border-color: #00ff00; }
+        }
+
+        h1 { font-size: 2rem; text-shadow: 0 0 10px #00ff00; }
+        p { color: #00cc00; }
+        
+        .status { margin-top: 20px; font-size: 0.9rem; color: #888; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>SYSTEM ACCESS GRANTED</h1>
+        <div class="typing">Scanning Network... Please wait...</div>
+        <p>[####################] 100%</p>
+        <div class="status">
+            User IP: LOGGED <br>
+            Location: ENCRYPTED <br>
+            System Status: SECURE
+        </div>
+        <br>
+        <h2 style="color: white;">Welcome to the Future</h2>
+    </div>
+
+</body>
+</html>
